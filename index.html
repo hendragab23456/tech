@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Tech Store</title>
+
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #home, #shop, #watches, #audio, #checkout {
+            scroll-margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar">
+
+    <div class="logo">
+        <i class="fa-solid fa-t"></i>
+        <span>Techora</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#watches">Watches</a></li>
+        <li><a href="#audio">Audio</a></li>
+        <li><a href="#checkout">Checkout</a></li>
+    </ul>
+
+    <div class="nav-icons">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-bag-shopping"></i>
+    </div>
+
+</nav>
+
+
+
+
+
+    <section class="hero" id="home">
+
+        <!-- Left Content -->
+        <div class="hero-content">
+
+            <span class="subtitle">SMART TECH STORE</span>
+
+            <h1>
+                Tech you'll <span>love</span>,<br>
+                delivered fast.
+            </h1>
+
+            <p>
+                Smart watches, headphones, phones and everyday
+                gadgets. Pick your favorites and finish your order
+                in one WhatsApp message.
+            </p>
+
+            <!-- Buttons -->
+            <div class="hero-buttons">
+
+                <a href="#shop" class="shop-btn">
+                    Shop now
+                </a>
+
+                <a href="#watches" class="explore-btn">
+                    Explore watches
+                </a>
+
+            </div>
+
+            <!-- Statistics -->
+            <div class="hero-stats">
+
+                <div class="stat">
+                    <h2>20+</h2>
+                    <span>Products</span>
+                </div>
+
+                <div class="stat">
+                    <h2>4.8★</h2>
+                    <span>Average rating</span>
+                </div>
+
+                <div class="stat">
+                    <h2>24h</h2>
+                    <span>Fast shipping</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Right Image -->
+        <div class="hero-image">
+
+            <!-- Background Circle -->
+            <div class="circle"></div>
+
+            <!-- Image Card -->
+            <div class="image-card">
+
+                <!-- Change image from here -->
+                <img
+                    src="./WhatsApp Image 2026-12-04 at 3.12.08 PM.jpeg"
+                    alt="Smart Watch"
+                >
+
+            </div>
+
+            <!-- Limited Offer -->
+            <div class="offer-badge">
+                <span>Limited offer</span>
+                <h2>35% OFF</h2>
+            </div>
+
+            <!-- Rating Badge -->
+            <div class="rating-badge">
+
+                <!--div class="stars">
+                    <span class="material-symbols-outlined">star</span>
+                    <span class="material-symbols-outlined">star</span>
+                    <span class="material-symbols-outlined">star</span>
+                    <span class="material-symbols-outlined">star</span>
+                    <span class="material-symbols-outlined">star</span>
+                </div-->
+                <div class="stars">
+    <span class="material-symbols-outlined">star</span>
+    <span class="material-symbols-outlined">star</span>
+    <span class="material-symbols-outlined">star</span>
+    <span class="material-symbols-outlined">star</span>
+    <span class="material-symbols-outlined">star</span>
+</div>
+
+
+                <span>Loved by 5,000+ customers</span>
+
+            </div>
+
+        </div>
+
+    </section><section class="promo-section">
+
+    <div class="promo-card watch-promo">
+        <div class="promo-content">
+            <span class="promo-label">BEST DEAL</span>
+            <h2>Edge-to-edge<br>screens</h2>
+            <p>Full-screen smart watches with all-day battery.</p>
+            <a href="#" class="promo-btn">Shop watches</a>
+        </div>
+
+        <div class="promo-image">
+            <img src="./WhatsApp Image 2026-12-10 at 10.56.34 PM.jpeg" alt="Smart Watch">
+        </div>
+    </div>
+
+    <div class="promo-card audio-promo">
+        <div class="promo-content">
+            <span class="promo-label">NEW ARRIVAL</span>
+            <h2>Sound that moves<br>you</h2>
+            <p>Wireless earbuds and headphones with deep bass.</p>
+            <a href="#" class="promo-btn">Shop audio</a>
+        </div>
+
+        <div class="promo-image">
+            <img src="./WhatsApp Image 2026-12-10 at 10.56.35 PM.jpeg" alt="Wireless Earbuds">
+        </div>
+    </div>
+
+</section>
+
+
+<!-- Categories Section -->
+
+<section class="categories">
+
+    <div class="section-heading">
+        <h2>Find things you'll love</h2>
+        <p>Browse our most popular categories</p>
+    </div>
+
+    <div class="categories-container">
+
+        <!-- Category 1 -->
+        <div class="category-card" id="watches">
+            <div class="category-image">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                     alt="Smart Watches">
+            </div>
+
+            <div class="category-info">
+                <h3>Smart Watches</h3>
+                <p>Smart style for every day.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="category-card" id="audio">
+            <div class="category-image">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                     alt="Headphones">
+            </div>
+
+            <div class="category-info">
+                <h3>Headphones</h3>
+                <p>Experience amazing sound.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="category-card">
+            <div class="category-image">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                     alt="Smart Phones">
+            </div>
+
+            <div class="category-info">
+                <h3>Smart Phones</h3>
+                <p>Stay connected everywhere.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Category 4 -->
+        <div class="category-card">
+            <div class="category-image">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+                     alt="Laptops">
+            </div>
+
+            <div class="category-info">
+                <h3>Laptops</h3>
+                <p>Power up your productivity.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="featured" id="shop">
+    <div class="container">
+
+        <div class="featured-header">
+            <div>
+                <h2>Featured collection</h2>
+                <p>Hand-picked favorites from our customers</p>
+            </div>
+
+            <a href="#" class="all-products">
+                View all products <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="products">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="badge new">New</span>
+                    <span class="category">Watches</span>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Smart Watch">
+                </div>
+
+                <h3>Pulse Ultra Smartwatch</h3>
+
+                <div class="product-info">
+                    <p><i class="fa-solid fa-star"></i> 4.9 <span>(1.4k reviews)</span></p>
+                    <strong>$199</strong>
+                </div>
+
+                <div class="product-buttons">
+                    <button>Add to Cart</button>
+                    <button class="view">View</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="badge hot">Hot</span>
+                    <span class="category">Audio</span>
+                    <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600" alt="Headphones">
+                </div>
+
+                <h3>Silence ANC Max</h3>
+
+                <div class="product-info">
+                    <p><i class="fa-solid fa-star"></i> 4.9 <span>(2.3k reviews)</span></p>
+                    <strong>$249</strong>
+                </div>
+
+                <div class="product-buttons">
+                    <button>Add to Cart</button>
+                    <button class="view">View</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="badge hot">Hot</span>
+                    <span class="category">Audio</span>
+                    <img src="https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600" alt="Earbuds">
+                </div>
+
+                <h3>Buds Air Pro</h3>
+
+                <div class="product-info">
+                    <p><i class="fa-solid fa-star"></i> 4.8 <span>(2.0k reviews)</span></p>
+                    <strong>$129</strong>
+                </div>
+
+                <div class="product-buttons">
+                    <button>Add to Cart</button>
+                    <button class="view">View</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="badge hot">Hot</span>
+                    <span class="category">Audio</span>
+                    <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600" alt="Speaker">
+                </div>
+
+                <h3>Boom Portable Speaker</h3>
+
+                <div class="product-info">
+                    <p><i class="fa-solid fa-star"></i> 4.7 <span>(1.5k reviews)</span></p>
+                    <strong>$79</strong>
+                </div>
+
+                <div class="product-buttons">
+                    <button>Add to Cart</button>
+                    <button class="view">View</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+  
+<section class="sale">
+    <div class="sale-content">
+
+        <span class="sale-label">SEASON SALE</span>
+
+        <h1>
+            Upgrade your<br>
+            everyday carry
+        </h1>
+
+        <p>
+            Save up to 35% on selected gadgets this month.
+            Limited stock, so don't wait too long.
+        </p>
+
+        <button class="sale-btn">
+            Grab the deals
+        </button>
+
+    </div>
+</section>
+
+<section class="features">
+    <div class="features-container">
+
+        <div class="features-card">
+            <div class="icon">
+                <i class="fa-solid fa-truck"></i>
+            </div>
+            <h3>Fast delivery</h3>
+            <p>Orders ship within 24 hours, free over $100.</p>
+        </div>
+
+        <div class="features-card">
+            <div class="icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>1-year warranty</h3>
+            <p>Every product is covered, no questions asked.</p>
+        </div>
+
+        <div class="features-card">
+            <div class="icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+            <h3>Easy returns</h3>
+            <p>Changed your mind? Return within 14 days.</p>
+        </div>
+
+        <div class="features-card">
+            <div class="icon">
+                <i class="fa-regular fa-comment"></i>
+            </div>
+            <h3>WhatsApp support</h3>
+            <p>Chat with a real person, any time you need.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section class="ordering" id="checkout">
+    <div class="ordering-header">
+        <h2>How ordering works</h2>
+        <p>Three simple steps, no account needed</p>
+    </div>
+
+    <div class="steps-container">
+
+        <div class="step-card">
+            <span class="step-number">01</span>
+            <h3>Pick your products</h3>
+            <p>Browse, search and filter by category or price.</p>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">02</span>
+            <h3>Add to cart</h3>
+            <p>Your cart is saved in your browser, so it's still there when you come back.</p>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">03</span>
+            <h3>Checkout on WhatsApp</h3>
+            <p>Fill in your details and we send the full order to our WhatsApp.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section class="newsletter">
+    <div class="newsletter-content">
+        <div class="newsletter-text">
+            <h2>Ready to get our new stuff?</h2>
+            <p>
+                Join the list and be the first to hear about launches
+                <br>
+                and deals.
+            </p>
+        </div>
+
+        <form class="newsletter-form">
+            <input type="email" placeholder="Your email" required>
+
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- About -->
+        <div class="footer-about">
+
+            <div class="footer-logo">
+                <span>T</span>
+                <h2>Techora</h2>
+            </div>
+
+            <p>
+                Smart gadgets for everyday life. A demo store
+                built with plain HTML, CSS and a little
+                JavaScript.
+            </p>
+
+        </div>
+
+        <!-- Shop -->
+        <div class="footer-links">
+            <h3>Shop</h3>
+
+            <a href="#">Watches</a>
+            <a href="#">Audio</a>
+            <a href="#">Phones</a>
+            <a href="#">Accessories</a>
+        </div>
+
+        <!-- Pages -->
+        <div class="footer-links">
+            <h3>Pages</h3>
+
+            <a href="#">Home</a>
+            <a href="#">All products</a>
+            <a href="#">Checkout</a>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-links">
+            <h3>Support</h3>
+
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">FAQ</a>
+        </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+
+        <p>© 2026 Techora. Student project, not a real store.</p>
+
+        <p>Photos from Unsplash</p>
+
+    </div>
+
+</footer>
+
+
+
+</body>
+</html>
