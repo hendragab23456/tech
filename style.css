@@ -2077,3 +2077,78 @@ html {
         padding: 12px 15px;
     }
 }
+
+/* ===== HOME PAGE WIDTH FIX ===== */
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    display: block;
+}
+
+.navbar {
+    width: calc(100% - 40px);
+    max-width: 1500px;
+}
+
+.hero {
+    width: 92%;
+    max-width: 1500px;
+}
+
+@media (max-width: 700px) {
+
+    .navbar,
+    .hero,
+    .categories,
+    .promo-section,
+    .sale,
+    .newsletter {
+        width: calc(100% - 24px) !important;
+        max-width: 100% !important;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 30px 18px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .circle {
+        max-width: 90%;
+    }
+
+    .image-card {
+        max-width: 85%;
+    }
+
+    .container,
+    .features-container,
+    .steps-container,
+    .footer-container,
+    .footer-bottom {
+        width: 90%;
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
