@@ -1,0 +1,1606 @@
+
+<!--DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Techora | Shop</title>
+    <link rel="stylesheet" href="shop.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="shop-page">
+
+    <!-- NAVBAR --
+   
+
+
+    <section class="shop-hero">
+        <h1>SHOP</h1>
+    </section>
+
+
+    <!-- MAIN -
+    <main class="shop-main">
+
+        <div class="shop-heading">
+            <h2>Explore Our Products</h2>
+
+            <div class="shop-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search products...">
+            </div>
+        </div>
+
+
+        <div class="shop-layout">
+
+            <!-- SIDEBAR --
+            <aside class="shop-sidebar">
+
+                <h3>Categories</h3>
+
+                <div class="shop-categories">
+
+                    <button class="category-filter active"
+                        data-category="All">
+                        All Products <span>20</span>
+                    </button>
+
+                    <button class="category-filter"
+                        data-category="Watches">
+                        Watches <span>5</span>
+                    </button>
+
+                    <button class="category-filter"
+                        data-category="Audio">
+                        Audio <span>4</span>
+                    </button>
+
+                    <button class="category-filter"
+                        data-category="Phones">
+                        Phones <span>4</span>
+                    </button>
+
+                    <button class="category-filter"
+                        data-category="Cameras">
+                        Cameras <span>3</span>
+                    </button>
+
+                    <button class="category-filter"
+                        data-category="Accessories">
+                        Accessories <span>4</span>
+                    </button>
+
+                </div>
+
+
+                <!-- PRICE FILTER --
+                <div class="shop-price-filter">
+
+                    <h3>Max Price</h3>
+
+                    <div class="price-labels">
+                        <span>$0</span>
+                        <strong id="maxPriceLabel">$900</strong>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="maxPrice"
+                        min="0"
+                        max="900"
+                        value="900"
+                        step="10">
+
+                </div>
+
+            </aside>
+
+
+            <!-- PRODUCTS --
+            <section class="shop-products">
+
+                <div class="shop-toolbar">
+
+                    <p id="productsCount">Showing 20 products</p>
+
+                    <select>
+                        <option>Sort By</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                    </select>
+
+                </div>
+
+
+                <div class="shop-products-grid">
+
+
+                    <!-- WATCHES 5 --
+
+                    <article class="shop-product-card"
+                        data-name="Apple Watch Series 9"
+                        data-price="399"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.9"
+                        data-reviews="320">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?auto=format&fit=crop&w=700&q=85" alt="Apple Watch">
+                            <span class="shop-tag">Popular</span>
+                        </div>
+
+                        <h3>Apple Watch Series 9</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.9 <small>(320)</small></span>
+                            <strong>$399</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Samsung Galaxy Watch"
+                        data-price="299"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.8"
+                        data-reviews="210">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=700&q=85" alt="Samsung Watch">
+                        </div>
+
+                        <h3>Samsung Galaxy Watch</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.8 <small>(210)</small></span>
+                            <strong>$299</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Classic Smart Watch"
+                        data-price="199"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.7"
+                        data-reviews="180">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85" alt="Classic Watch">
+                        </div>
+
+                        <h3>Classic Smart Watch</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.7 <small>(180)</small></span>
+                            <strong>$199</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Minimalist Watch"
+                        data-price="149"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="150">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=700&q=85" alt="Minimalist Watch">
+                        </div>
+
+                        <h3>Minimalist Watch</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(150)</small></span>
+                            <strong>$149</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Sport Smart Watch"
+                        data-price="179"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1544117519-31a4b719223d?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.5"
+                        data-reviews="130">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?auto=format&fit=crop&w=700&q=85" alt="Sport Watch">
+                        </div>
+
+                        <h3>Sport Smart Watch</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.5 <small>(130)</small></span>
+                            <strong>$179</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- AUDIO 4 --
+
+                    <article class="shop-product-card"
+                        data-name="Wireless Headphones"
+                        data-price="199"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.9"
+                        data-reviews="450">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85" alt="Headphones">
+                        </div>
+
+                        <h3>Wireless Headphones</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.9 <small>(450)</small></span>
+                            <strong>$199</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="AirPods Pro"
+                        data-price="249"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.8"
+                        data-reviews="380">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=700&q=85" alt="AirPods">
+                        </div>
+
+                        <h3>AirPods Pro</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.8 <small>(380)</small></span>
+                            <strong>$249</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Bluetooth Speaker"
+                        data-price="89"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.7"
+                        data-reviews="240">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85" alt="Speaker">
+                        </div>
+
+                        <h3>Bluetooth Speaker</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.7 <small>(240)</small></span>
+                            <strong>$89</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Studio Headset"
+                        data-price="159"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="170">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=700&q=85" alt="Studio Headset">
+                        </div>
+
+                        <h3>Studio Headset</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(170)</small></span>
+                            <strong>$159</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PHONES 4 --
+
+                    <article class="shop-product-card"
+                        data-name="iPhone 15 Pro"
+                        data-price="899"
+                        data-category="Phones"
+                        data-image="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.9"
+                        data-reviews="520">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=700&q=85" alt="iPhone">
+                        </div>
+
+                        <h3>iPhone 15 Pro</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.9 <small>(520)</small></span>
+                            <strong>$899</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Samsung Galaxy S24"
+                        data-price="799"
+                        data-category="Phones"
+                        data-image="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.8"
+                        data-reviews="410">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=700&q=85" alt="Samsung Phone">
+                        </div>
+
+                        <h3>Samsung Galaxy S24</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.8 <small>(410)</small></span>
+                            <strong>$799</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Google Pixel Phone"
+                        data-price="649"
+                        data-category="Phones"
+                        data-image="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.7"
+                        data-reviews="260">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=700&q=85" alt="Google Pixel">
+                        </div>
+
+                        <h3>Google Pixel Phone</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.7 <small>(260)</small></span>
+                            <strong>$649</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Smart Phone"
+                        data-price="499"
+                        data-category="Phones"
+                        data-image="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="190">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=85" alt="Smart Phone">
+                        </div>
+
+                        <h3>Smart Phone</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(190)</small></span>
+                            <strong>$499</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CAMERAS 3 --
+
+                    <article class="shop-product-card"
+                        data-name="Canon Digital Camera"
+                        data-price="699"
+                        data-category="Cameras"
+                        data-image="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.9"
+                        data-reviews="300">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=85" alt="Canon Camera">
+                        </div>
+
+                        <h3>Canon Digital Camera</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.9 <small>(300)</small></span>
+                            <strong>$699</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Snap Compact Camera"
+                        data-price="299"
+                        data-category="Cameras"
+                        data-image="https://images.unsplash.com/photo-1722842179244-b4a90215d04e?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="560">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1722842179244-b4a90215d04e?auto=format&fit=crop&w=700&q=85" alt="Compact Camera">
+                        </div>
+
+                        <h3>Snap Compact Camera</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(560)</small></span>
+                            <strong>$299</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Professional Camera"
+                        data-price="799"
+                        data-category="Cameras"
+                        data-image="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.8"
+                        data-reviews="220">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=85" alt="Professional Camera">
+                        </div>
+
+                        <h3>Professional Camera</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.8 <small>(220)</small></span>
+                            <strong>$799</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- ACCESSORIES 4 --
+
+                    <article class="shop-product-card"
+                        data-name="Wireless Charging Pad"
+                        data-price="39"
+                        data-category="Accessories"
+                        data-image="https://images.unsplash.com/photo-1545235616-db3cd822ad8c?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.5"
+                        data-reviews="120">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1545235616-db3cd822ad8c?auto=format&fit=crop&w=700&q=85" alt="Wireless Charging Pad">
+                        </div>
+
+                        <h3>Wireless Charging Pad</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.5 <small>(120)</small></span>
+                            <strong>$39</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Phone Case"
+                        data-price="19"
+                        data-category="Accessories"
+                        data-image="https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.4"
+                        data-reviews="90">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=700&q=85" alt="Phone Case">
+                        </div>
+
+                        <h3>Phone Case</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.4 <small>(90)</small></span>
+                            <strong>$19</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="USB C Cable"
+                        data-price="15"
+                        data-category="Accessories"
+                        data-image="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.5"
+                        data-reviews="110">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=85" alt="USB Cable">
+                        </div>
+
+                        <h3>USB C Cable</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.5 <small>(110)</small></span>
+                            <strong>$15</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Smart Watch Band"
+                        data-price="25"
+                        data-category="Accessories"
+                        data-image="https://images.unsplash.com/photo-1617043786394-f977fa12eddf?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="140">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1617043786394-f977fa12eddf?auto=format&fit=crop&w=700&q=85" alt="Watch Band">
+                        </div>
+
+                        <h3>Smart Watch Band</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(140)</small></span>
+                            <strong>$25</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="shop-empty" id="emptyMessage" hidden>
+                    <h3>No products found</h3>
+                    <p>Try changing your filters.</p>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- PRODUCT MODAL --
+    <div class="shop-modal" id="productModal">
+
+        <div class="shop-modal-backdrop" id="modalBackdrop"></div>
+
+        <div class="shop-modal-content">
+
+            <button class="shop-modal-close" id="modalClose">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <img src="" id="modalImage" alt="Product">
+
+            <div class="shop-modal-info">
+
+                <h2 id="modalName"></h2>
+
+                <p id="modalCategory"></p>
+
+                <p id="modalRating"></p>
+
+                <strong id="modalPrice"></strong>
+
+            </div>
+
+        </div>
+
+    </div>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- About --
+        <div class="footer-about">
+
+            <div class="footer-logo">
+                <span>T</span>
+                <h2>Techora</h2>
+            </div>
+
+            <p>
+                Smart gadgets for everyday life. A demo store
+                built with plain HTML, CSS and a little
+                JavaScript.
+            </p>
+
+        </div>
+
+        <!-- Shop --
+        <div class="footer-links">
+            <h3>Shop</h3>
+
+            <a href="#">Watches</a>
+            <a href="#">Audio</a>
+            <a href="#">Phones</a>
+            <a href="#">Accessories</a>
+        </div>
+
+        <!-- Pages --
+        <div class="footer-links">
+            <h3>Pages</h3>
+
+            <a href="#">Home</a>
+            <a href="#">All products</a>
+            <a href="#">Checkout</a>
+        </div>
+
+        <!-- Support --
+        <div class="footer-links">
+            <h3>Support</h3>
+
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">FAQ</a>
+        </div>
+
+    </div>
+
+    <!-- Bottom --
+    <div class="footer-bottom">
+
+        <p>© 2026 Techora. Student project, not a real store.</p>
+
+        <p>Photos from Unsplash</p>
+
+    </div>
+
+</footer>
+
+
+
+
+    <script src="./shop .js"></script>
+
+</body>
+</html-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Techora | Shop</title>
+
+    <link rel="stylesheet" href="shop.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="shop-page">
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-t"></i>
+            <span>Techora</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="index.html#watches">Watches</a></li>
+            <li><a href="index.html#audio">Audio</a></li>
+            <li><a href="index.html#checkout">Checkout</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="shop-hero">
+        <h1>SHOP</h1>
+    </section>
+
+
+    <!-- MAIN -->
+
+    <main class="shop-main">
+
+        <div class="shop-heading">
+
+            <h2>Explore Our Products</h2>
+
+            <div class="shop-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search products..." id="searchInput">
+            </div>
+
+        </div>
+
+
+        <div class="shop-layout">
+
+            <!-- SIDEBAR -->
+
+            <aside class="shop-sidebar">
+
+                <h3>Categories</h3>
+
+                <div class="shop-categories">
+
+                    <button class="category-filter active" data-category="All">
+                        All Products <span>20</span>
+                    </button>
+
+                    <button class="category-filter" data-category="Watches">
+                        Watches <span>5</span>
+                    </button>
+
+                    <button class="category-filter" data-category="Audio">
+                        Audio <span>4</span>
+                    </button>
+
+                    <button class="category-filter" data-category="Phones">
+                        Phones <span>4</span>
+                    </button>
+
+                    <button class="category-filter" data-category="Cameras">
+                        Cameras <span>3</span>
+                    </button>
+
+                    <button class="category-filter" data-category="Accessories">
+                        Accessories <span>4</span>
+                    </button>
+
+                </div>
+
+
+                <!-- PRICE FILTER -->
+
+                <div class="shop-price-filter">
+
+                    <h3>Max Price</h3>
+
+                    <div class="price-labels">
+                        <span>$0</span>
+                        <strong id="maxPriceLabel">$900</strong>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="maxPrice"
+                        min="0"
+                        max="900"
+                        value="900"
+                        step="10">
+
+                </div>
+
+            </aside>
+
+
+            <!-- PRODUCTS -->
+
+            <section class="shop-products">
+
+                <div class="shop-toolbar">
+
+                    <p id="productsCount">Showing 20 products</p>
+
+                    <select id="sortProducts">
+                        <option value="default">Sort By</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                    </select>
+
+                </div>
+
+
+                <div class="shop-products-grid">
+
+
+                    <!-- WATCHES 5 -->
+
+                    <article class="shop-product-card"
+                        data-name="Apple Watch Series 9"
+                        data-price="399"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.9"
+                        data-reviews="320">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?auto=format&fit=crop&w=700&q=85" alt="Apple Watch">
+                            <span class="shop-tag">Popular</span>
+                        </div>
+
+                        <h3>Apple Watch Series 9</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.9 <small>(320)</small></span>
+                            <strong>$399</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Samsung Galaxy Watch"
+                        data-price="299"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.8"
+                        data-reviews="210">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=700&q=85" alt="Samsung Watch">
+                        </div>
+
+                        <h3>Samsung Galaxy Watch</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.8 <small>(210)</small></span>
+                            <strong>$299</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Classic Smart Watch"
+                        data-price="199"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.7"
+                        data-reviews="180">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85" alt="Classic Watch">
+                        </div>
+
+                        <h3>Classic Smart Watch</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.7 <small>(180)</small></span>
+                            <strong>$199</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Minimalist Watch"
+                        data-price="149"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="150">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=700&q=85" alt="Minimalist Watch">
+                        </div>
+
+                        <h3>Minimalist Watch</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(150)</small></span>
+                            <strong>$149</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Sport Smart Watch"
+                        data-price="179"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1544117519-31a4b719223d?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.5"
+                        data-reviews="130">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?auto=format&fit=crop&w=700&q=85" alt="Sport Watch">
+                        </div>
+
+                        <h3>Sport Smart Watch</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.5 <small>(130)</small></span>
+                            <strong>$179</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- AUDIO 4 -->
+
+                    <article class="shop-product-card"
+                        data-name="Wireless Headphones"
+                        data-price="199"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.9"
+                        data-reviews="450">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85" alt="Headphones">
+                        </div>
+
+                        <h3>Wireless Headphones</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.9 <small>(450)</small></span>
+                            <strong>$199</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="AirPods Pro"
+                        data-price="249"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.8"
+                        data-reviews="380">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=700&q=85" alt="AirPods">
+                        </div>
+
+                        <h3>AirPods Pro</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.8 <small>(380)</small></span>
+                            <strong>$249</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Bluetooth Speaker"
+                        data-price="89"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.7"
+                        data-reviews="240">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85" alt="Speaker">
+                        </div>
+
+                        <h3>Bluetooth Speaker</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.7 <small>(240)</small></span>
+                            <strong>$89</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Studio Headset"
+                        data-price="159"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="170">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=700&q=85" alt="Studio Headset">
+                        </div>
+
+                        <h3>Studio Headset</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(170)</small></span>
+                            <strong>$159</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PHONES 4 -->
+
+                    <article class="shop-product-card"
+                        data-name="iPhone 15 Pro"
+                        data-price="899"
+                        data-category="Phones"
+                        data-image="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.9"
+                        data-reviews="520">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=700&q=85" alt="iPhone">
+                        </div>
+
+                        <h3>iPhone 15 Pro</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.9 <small>(520)</small></span>
+                            <strong>$899</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Samsung Galaxy S24"
+                        data-price="799"
+                        data-category="Phones"
+                        data-image="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.8"
+                        data-reviews="410">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=700&q=85" alt="Samsung Phone">
+                        </div>
+
+                        <h3>Samsung Galaxy S24</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.8 <small>(410)</small></span>
+                            <strong>$799</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Google Pixel Phone"
+                        data-price="649"
+                        data-category="Phones"
+                        data-image="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.7"
+                        data-reviews="260">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=700&q=85" alt="Google Pixel">
+                        </div>
+
+                        <h3>Google Pixel Phone</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.7 <small>(260)</small></span>
+                            <strong>$649</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Smart Phone"
+                        data-price="499"
+                        data-category="Phones"
+                        data-image="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="190">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=85" alt="Smart Phone">
+                        </div>
+
+                        <h3>Smart Phone</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(190)</small></span>
+                            <strong>$499</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CAMERAS 3 -->
+
+                    <article class="shop-product-card"
+                        data-name="Canon Digital Camera"
+                        data-price="699"
+                        data-category="Cameras"
+                        data-image="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.9"
+                        data-reviews="300">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=85" alt="Canon Camera">
+                        </div>
+
+                        <h3>Canon Digital Camera</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.9 <small>(300)</small></span>
+                            <strong>$699</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Snap Compact Camera"
+                        data-price="299"
+                        data-category="Cameras"
+                        data-image="https://images.unsplash.com/photo-1722842179244-b4a90215d04e?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="560">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1722842179244-b4a90215d04e?auto=format&fit=crop&w=700&q=85" alt="Compact Camera">
+                        </div>
+
+                        <h3>Snap Compact Camera</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(560)</small></span>
+                            <strong>$299</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Professional Camera"
+                        data-price="799"
+                        data-category="Cameras"
+                        data-image="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.8"
+                        data-reviews="220">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=85" alt="Professional Camera">
+                        </div>
+
+                        <h3>Professional Camera</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.8 <small>(220)</small></span>
+                            <strong>$799</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- ACCESSORIES 4 -->
+
+                    <article class="shop-product-card"
+                        data-name="Wireless Charging Pad"
+                        data-price="39"
+                        data-category="Accessories"
+                        data-image="https://images.unsplash.com/photo-1545235616-db3cd822ad8c?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.5"
+                        data-reviews="120">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1545235616-db3cd822ad8c?auto=format&fit=crop&w=700&q=85" alt="Wireless Charging Pad">
+                        </div>
+
+                        <h3>Wireless Charging Pad</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.5 <small>(120)</small></span>
+                            <strong>$39</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Phone Case"
+                        data-price="19"
+                        data-category="Accessories"
+                        data-image="https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.4"
+                        data-reviews="90">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=700&q=85" alt="Phone Case">
+                        </div>
+
+                        <h3>Phone Case</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.4 <small>(90)</small></span>
+                            <strong>$19</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="USB C Cable"
+                        data-price="15"
+                        data-category="Accessories"
+                        data-image="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.5"
+                        data-reviews="110">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=85" alt="USB Cable">
+                        </div>
+
+                        <h3>USB C Cable</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.5 <small>(110)</small></span>
+                            <strong>$15</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                    <article class="shop-product-card"
+                        data-name="Smart Watch Band"
+                        data-price="25"
+                        data-category="Accessories"
+                        data-image="https://images.unsplash.com/photo-1617043786394-f977fa12eddf?auto=format&fit=crop&w=700&q=85"
+                        data-rate="4.6"
+                        data-reviews="140">
+
+                        <div class="shop-product-image">
+                            <img src="https://images.unsplash.com/photo-1617043786394-f977fa12eddf?auto=format&fit=crop&w=700&q=85" alt="Watch Band">
+                        </div>
+
+                        <h3>Smart Watch Band</h3>
+
+                        <div class="shop-product-details">
+                            <span class="shop-rating">⭐ 4.6 <small>(140)</small></span>
+                            <strong>$25</strong>
+                        </div>
+
+                        <div class="shop-card-buttons">
+                            <button class="shop-add-cart">Add to Cart</button>
+                            <button class="shop-view">View</button>
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <div class="shop-empty" id="emptyMessage" hidden>
+                    <h3>No products found</h3>
+                    <p>Try changing your filters.</p>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- PRODUCT MODAL -->
+
+    <div class="shop-modal" id="productModal">
+
+        <div class="shop-modal-backdrop" id="modalBackdrop"></div>
+
+        <div class="shop-modal-content">
+
+            <button class="shop-modal-close" id="modalClose">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <img src="" id="modalImage" alt="Product">
+
+            <div class="shop-modal-info">
+
+                <h2 id="modalName"></h2>
+
+                <p id="modalCategory"></p>
+
+                <p id="modalRating"></p>
+
+                <strong id="modalPrice"></strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <div class="footer-logo">
+                    <span>T</span>
+                    <h2>Techora</h2>
+                </div>
+
+                <p>
+                    Smart gadgets for everyday life. A demo store
+                    built with plain HTML, CSS and a little
+                    JavaScript.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Shop</h3>
+
+                <a href="index.html#watches">Watches</a>
+                <a href="index.html#audio">Audio</a>
+                <a href="shop.html">Phones</a>
+                <a href="shop.html">Accessories</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Pages</h3>
+
+                <a href="index.html#home">Home</a>
+                <a href="shop.html">All products</a>
+                <a href="index.html#checkout">Checkout</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Support</h3>
+
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Techora. Student project, not a real store.</p>
+
+            <p>Photos from Unsplash</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="./shop .js"></script>
+
+</body>
+
+</html>

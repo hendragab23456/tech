@@ -10,7 +10,7 @@
 }
 body {
     font-family: 'Roboto', sans-serif;
-    background-color: #202951;
+    background-color: black;
     margin: 0;
     padding: 0;
 
@@ -433,7 +433,7 @@ body {
 body {
     margin: 0;
     padding: 0;
-    background-color: #202951;
+    background-color: white;
     font-family: Arial, sans-serif;
     display: flex;
     flex-direction: column;
@@ -535,7 +535,7 @@ body {
 
 .section-heading h2 {
     font-size: 42px;
-    color: #ffffff;
+    color: black;
     font-weight: 900;
     margin: 15px 0;
 }
